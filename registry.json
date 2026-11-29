@@ -8,8 +8,8 @@
       "author": "scalpelpoe",
       "description": "Easily monitor exchange rates for currency. Pretty straightforward.",
       "repo": "scalpelpoe/scalpel-currency-exchange",
-      "latestVersion": "1.4.0",
-      "sha256": "8e93fbb6542d3ebfdf10e2da4718b9a7a586b59b804ddb893b53b92b942c7f7f",
+      "latestVersion": "1.5.0",
+      "sha256": "008e50cf0a240483021d31ae801a91ef538f254c0af10ced515f3832145ae6f6",
       "scalpelMinVersion": ">=0.9.13-rc3",
       "poeVersions": [
         1,
