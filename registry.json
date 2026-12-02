@@ -219,6 +219,26 @@
       ],
       "iconUrl": "https://raw.githubusercontent.com/eniner/scalpel-strats/main/icon.svg",
       "homepage": "https://github.com/eniner/scalpel-strats"
+    },
+    {
+      "id": "scalpel-incursion",
+      "name": "Incursion Helper",
+      "author": "portlek",
+      "description": "Temple of Atzoatl advisor: which architect to kill and which door to open, read from the Alva temple screen.",
+      "repo": "portlek/scalpel-incursion",
+      "latestVersion": "0.1.1",
+      "sha256": "77572f22dc0ab654be1a3287cba6a67b9594aee85be0a86d33be21986346a345",
+      "scalpelMinVersion": ">=1.0.7",
+      "poeVersions": [
+        1
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/portlek/scalpel-incursion/master/icon.svg",
+      "homepage": "https://github.com/portlek/scalpel-incursion",
+      "screenshots": [
+        "https://raw.githubusercontent.com/portlek/scalpel-incursion/master/docs/example.v8.webp",
+        "https://raw.githubusercontent.com/portlek/scalpel-incursion/master/docs/badges.v8.png",
+        "https://raw.githubusercontent.com/portlek/scalpel-incursion/master/docs/settings.v1.png"
+      ]
     }
   ]
 }
