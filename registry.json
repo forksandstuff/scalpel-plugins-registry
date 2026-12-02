@@ -226,8 +226,8 @@
       "author": "portlek",
       "description": "Temple of Atzoatl advisor: which architect to kill and which door to open, read from the Alva temple screen.",
       "repo": "portlek/scalpel-incursion",
-      "latestVersion": "0.1.0",
-      "sha256": "62d9b03f4ecd3b0abdddf13c633212022a489fcbe81760757f2b4d39291ee71c",
+      "latestVersion": "0.1.1",
+      "sha256": "77572f22dc0ab654be1a3287cba6a67b9594aee85be0a86d33be21986346a345",
       "scalpelMinVersion": ">=1.0.7",
       "poeVersions": [
         1
