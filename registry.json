@@ -235,8 +235,9 @@
       "iconUrl": "https://raw.githubusercontent.com/portlek/scalpel-incursion/master/icon.svg",
       "homepage": "https://github.com/portlek/scalpel-incursion",
       "screenshots": [
-        "https://raw.githubusercontent.com/portlek/scalpel-incursion/master/docs/example.v7.webp",
-        "https://raw.githubusercontent.com/portlek/scalpel-incursion/master/docs/badges.v7.png"
+        "https://raw.githubusercontent.com/portlek/scalpel-incursion/master/docs/example.v8.webp",
+        "https://raw.githubusercontent.com/portlek/scalpel-incursion/master/docs/badges.v8.png",
+        "https://raw.githubusercontent.com/portlek/scalpel-incursion/master/docs/settings.v1.png"
       ]
     }
   ]
