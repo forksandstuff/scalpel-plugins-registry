@@ -246,8 +246,8 @@
       "author": "portlek",
       "description": "poe.ninja prices next to each reward on the Runeshape Combinations screen, in the currency of your choice.",
       "repo": "portlek/scalpel-expedition",
-      "latestVersion": "0.1.0",
-      "sha256": "829a9b8042ca1a319ea19ae5cec56934bf9400809b20f7948e09024ec41beaa2",
+      "latestVersion": "0.1.1",
+      "sha256": "807781e40a4d50dffff4cdaa7583778e256f635aef2f528ab14febef438dae79",
       "scalpelMinVersion": ">=1.0.7",
       "poeVersions": [
         2
