@@ -239,6 +239,24 @@
         "https://raw.githubusercontent.com/portlek/scalpel-incursion/master/docs/badges.v8.png",
         "https://raw.githubusercontent.com/portlek/scalpel-incursion/master/docs/settings.v1.png"
       ]
+    },
+    {
+      "id": "scalpel-expedition",
+      "name": "Rune Price Checker",
+      "author": "portlek",
+      "description": "poe.ninja prices next to each reward on the Runeshape Combinations screen, in the currency of your choice.",
+      "repo": "portlek/scalpel-expedition",
+      "latestVersion": "0.1.0",
+      "sha256": "829a9b8042ca1a319ea19ae5cec56934bf9400809b20f7948e09024ec41beaa2",
+      "scalpelMinVersion": ">=1.0.7",
+      "poeVersions": [
+        2
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/portlek/scalpel-expedition/master/icon.svg",
+      "homepage": "https://github.com/portlek/scalpel-expedition",
+      "screenshots": [
+        "https://raw.githubusercontent.com/portlek/scalpel-expedition/master/docs/example.v2.png"
+      ]
     }
   ]
 }
