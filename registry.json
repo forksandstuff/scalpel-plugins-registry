@@ -228,21 +228,22 @@
       "id": "scalpel-stash-ninja",
       "name": "Stash Ninja",
       "author": "portlek",
-      "description": "poe.ninja prices on PoE2's stash tabs, inventory, Ritual window, Runeshape Combinations list and Currency Exchange (with the best flips), all with one hotkey. Replaces Ritual Ninja and Rune Price Checker.",
-      "repo": "portlek/scalpel-stash-ninja",
-      "latestVersion": "0.2.2",
-      "sha256": "991ad394dc0ffcbe99d336867628e01c0a294305e88924eb504f51c9742705bb",
+      "description": "poe.ninja prices on PoE2's stash tabs, inventory, Ritual window, Runeshape Combinations list and Currency Exchange (with the best flips), and the tiers of the Well of Souls, all with one hotkey. Replaces Ritual Ninja and Rune Price Checker.",
+      "repo": "scalpelpoe/scalpel-stash-ninja",
+      "latestVersion": "0.2.3",
+      "sha256": "94f02ad730196204ef7f1a4d97dd27a0b1cb09e9c46a8efd75a9a86c5b35947f",
       "scalpelMinVersion": ">=1.1.0",
       "poeVersions": [
         2
       ],
-      "iconUrl": "https://raw.githubusercontent.com/portlek/scalpel-stash-ninja/master/icon.svg?v=2",
-      "homepage": "https://github.com/portlek/scalpel-stash-ninja",
+      "iconUrl": "https://raw.githubusercontent.com/scalpelpoe/scalpel-stash-ninja/master/icon.svg?v=2",
+      "homepage": "https://github.com/scalpelpoe/scalpel-stash-ninja",
       "screenshots": [
-        "https://raw.githubusercontent.com/portlek/scalpel-stash-ninja/master/docs/example-inventory.v3.webp",
-        "https://raw.githubusercontent.com/portlek/scalpel-stash-ninja/master/docs/example-ritual.v3.webp",
-        "https://raw.githubusercontent.com/portlek/scalpel-stash-ninja/master/docs/example-exchange.v3.webp",
-        "https://raw.githubusercontent.com/portlek/scalpel-stash-ninja/master/docs/example-runeshape.v1.webp"
+        "https://raw.githubusercontent.com/scalpelpoe/scalpel-stash-ninja/master/docs/example-inventory.v3.webp",
+        "https://raw.githubusercontent.com/scalpelpoe/scalpel-stash-ninja/master/docs/example-ritual.v3.webp",
+        "https://raw.githubusercontent.com/scalpelpoe/scalpel-stash-ninja/master/docs/example-exchange.v3.webp",
+        "https://raw.githubusercontent.com/scalpelpoe/scalpel-stash-ninja/master/docs/example-runeshape.v1.webp",
+        "https://raw.githubusercontent.com/scalpelpoe/scalpel-stash-ninja/master/docs/example-souls.v1.webp"
       ]
     },
     {
